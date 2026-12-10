@@ -1,0 +1,201 @@
+conversation_key,user_turn,topic,cosine_distance,topic_name
+515514,2,0,0.69479775,translate / english / chinese
+378028,3,0,0.6932626,translate / english / chinese
+378028,12,0,0.6932626,translate / english / chinese
+378028,18,0,0.6932626,translate / english / chinese
+163926,3,0,0.69225407,translate / english / chinese
+240434,10,0,0.69066405,translate / english / chinese
+245722,10,0,0.69051594,translate / english / chinese
+203664,19,0,0.6892952,translate / english / chinese
+321539,1,0,0.68875015,translate / english / chinese
+295540,2,0,0.68844795,translate / english / chinese
+411111,1,1,0.8519457,answer / question / answer choices
+335189,8,1,0.8507668,answer / question / answer choices
+358857,1,1,0.85024935,answer / question / answer choices
+166998,3,1,0.85010165,answer / question / answer choices
+405347,2,1,0.8471423,answer / question / answer choices
+85222,1,1,0.84709466,answer / question / answer choices
+423990,17,1,0.8466258,answer / question / answer choices
+114205,8,1,0.845754,answer / question / answer choices
+62942,33,1,0.845721,answer / question / answer choices
+446430,2,1,0.8453871,answer / question / answer choices
+481434,1,2,0.8241266,know / don know / don
+73303,1,2,0.82090175,know / don know / don
+234109,2,2,0.82042617,know / don know / don
+293639,1,2,0.81943834,know / don know / don
+20673,1,2,0.81844914,know / don know / don
+321395,3,2,0.81823254,know / don know / don
+223505,4,2,0.8178965,know / don know / don
+476614,2,2,0.816738,know / don know / don
+55423,5,2,0.8163802,know / don know / don
+55560,2,2,0.8163802,know / don know / don
+105412,1,3,0.8411079,number / string / spell
+38376,7,3,0.8372957,number / string / spell
+270701,1,3,0.83727163,number / string / spell
+15880,1,3,0.83685577,number / string / spell
+270618,1,3,0.836763,number / string / spell
+270621,1,3,0.836763,number / string / spell
+270624,1,3,0.836763,number / string / spell
+270678,1,3,0.836763,number / string / spell
+270679,1,3,0.836763,number / string / spell
+270692,1,3,0.836763,number / string / spell
+88804,6,4,0.61765265,message / discussion short / hey message
+500592,1,4,0.58527064,message / discussion short / hey message
+500597,1,4,0.57682586,message / discussion short / hey message
+500590,1,4,0.56414545,message / discussion short / hey message
+500585,1,4,0.5629482,message / discussion short / hey message
+500595,1,4,0.5629482,message / discussion short / hey message
+500603,1,4,0.5629482,message / discussion short / hey message
+500609,1,4,0.5629482,message / discussion short / hey message
+500613,1,4,0.5629482,message / discussion short / hey message
+500623,1,4,0.5629482,message / discussion short / hey message
+214051,3,5,0.7882134,great / write / thank
+29821,4,5,0.78624475,great / write / thank
+360098,1,5,0.7846981,great / write / thank
+29785,1,5,0.7839087,great / write / thank
+246296,2,5,0.78385246,great / write / thank
+115354,6,5,0.78328085,great / write / thank
+63541,1,5,0.7830061,great / write / thank
+408373,2,5,0.781899,great / write / thank
+355248,1,5,0.78173774,great / write / thank
+67662,3,5,0.78157663,great / write / thank
+227656,5,6,0.80089605,explain / simple / terms
+155720,1,6,0.80062336,explain / simple / terms
+348728,1,6,0.79969496,explain / simple / terms
+232826,4,6,0.79930395,explain / simple / terms
+200961,32,6,0.79910934,explain / simple / terms
+201037,32,6,0.79910934,explain / simple / terms
+201038,32,6,0.79910934,explain / simple / terms
+201041,32,6,0.79910934,explain / simple / terms
+75894,2,6,0.7987813,explain / simple / terms
+171223,1,6,0.79876244,explain / simple / terms
+133452,4,7,1.0,write / make / like
+462694,5,7,1.0,write / make / like
+52310,5,7,0.9999755,write / make / like
+163794,1,7,0.9999755,write / make / like
+2438,1,7,0.9998405,write / make / like
+9062,2,7,0.9998405,write / make / like
+384007,1,7,0.9998405,write / make / like
+419590,1,7,0.9998405,write / make / like
+455306,1,7,0.9998405,write / make / like
+401075,5,7,0.9998022,write / make / like
+404031,2,8,0.73506117,rephrase / text words / rephrase following
+18712,1,8,0.73210025,rephrase / text words / rephrase following
+12493,3,8,0.7292274,rephrase / text words / rephrase following
+12493,4,8,0.7292274,rephrase / text words / rephrase following
+387913,2,8,0.72892773,rephrase / text words / rephrase following
+104674,2,8,0.72869337,rephrase / text words / rephrase following
+512257,2,8,0.7274189,rephrase / text words / rephrase following
+33097,6,8,0.7266692,rephrase / text words / rephrase following
+156065,4,8,0.7260319,rephrase / text words / rephrase following
+217838,5,8,0.7259002,rephrase / text words / rephrase following
+40193,8,9,0.73726135,vs / write / win
+181573,1,9,0.7370458,vs / write / win
+90218,5,9,0.73697925,vs / write / win
+335129,1,9,0.7367784,vs / write / win
+110487,6,9,0.7366922,vs / write / win
+129764,2,9,0.7366915,vs / write / win
+511348,1,9,0.73650193,vs / write / win
+60274,2,9,0.73631585,vs / write / win
+107011,6,9,0.7357082,vs / write / win
+107012,1,9,0.7357082,vs / write / win
+71127,1,10,0.721871,season / nba / nba season
+2246,1,10,0.7198335,season / nba / nba season
+436549,1,10,0.7195201,season / nba / nba season
+437989,1,10,0.7195201,season / nba / nba season
+76482,7,10,0.719182,season / nba / nba season
+264800,4,10,0.7188004,season / nba / nba season
+218608,4,10,0.7187115,season / nba / nba season
+46607,2,10,0.7179001,season / nba / nba season
+160656,2,10,0.71763086,season / nba / nba season
+265854,7,10,0.7173426,season / nba / nba season
+225587,1,11,0.5300604,hello / world / say
+365618,1,11,0.52987725,hello / world / say
+139205,1,11,0.5283192,hello / world / say
+399788,1,11,0.5276184,hello / world / say
+294228,1,11,0.52698255,hello / world / say
+283450,1,11,0.52696717,hello / world / say
+344056,1,11,0.52601826,hello / world / say
+99690,1,11,0.525499,hello / world / say
+319004,1,11,0.52367604,hello / world / say
+401697,1,11,0.5231019,hello / world / say
+269336,1,12,0.63120794,jane / 14 year / year old
+248336,4,12,0.6304438,jane / 14 year / year old
+224287,2,12,0.62949145,jane / 14 year / year old
+224289,1,12,0.62949145,jane / 14 year / year old
+257953,6,12,0.6291268,jane / 14 year / year old
+257999,5,12,0.6291268,jane / 14 year / year old
+366172,2,12,0.6282811,jane / 14 year / year old
+310467,1,12,0.62649035,jane / 14 year / year old
+310474,1,12,0.62649035,jane / 14 year / year old
+76457,1,12,0.62543815,jane / 14 year / year old
+126239,2,13,0.7240779,freedom planet / planet / freedom
+324856,3,13,0.72213477,freedom planet / planet / freedom
+136456,1,13,0.72206455,freedom planet / planet / freedom
+136469,1,13,0.72206455,freedom planet / planet / freedom
+254148,1,13,0.72206455,freedom planet / planet / freedom
+409509,1,13,0.7219111,freedom planet / planet / freedom
+417852,1,13,0.72169244,freedom planet / planet / freedom
+161733,6,13,0.7211983,freedom planet / planet / freedom
+144369,3,13,0.7211429,freedom planet / planet / freedom
+178799,2,13,0.7208866,freedom planet / planet / freedom
+334184,1,14,0.4035678,ar / prompt / detailed
+393248,1,14,0.36850291,ar / prompt / detailed
+36820,1,14,0.31723785,ar / prompt / detailed
+368428,1,14,0.3147189,ar / prompt / detailed
+37187,1,14,0.30566227,ar / prompt / detailed
+368435,1,14,0.30423796,ar / prompt / detailed
+292201,1,14,0.30385768,ar / prompt / detailed
+31141,1,14,0.30205727,ar / prompt / detailed
+31283,1,14,0.30205727,ar / prompt / detailed
+34382,1,14,0.29918593,ar / prompt / detailed
+414377,2,15,0.7433723,version / gpt / chatgpt
+209399,1,15,0.7431555,version / gpt / chatgpt
+165590,2,15,0.7408185,version / gpt / chatgpt
+451987,4,15,0.73912525,version / gpt / chatgpt
+294005,1,15,0.73886853,version / gpt / chatgpt
+66248,2,15,0.73884386,version / gpt / chatgpt
+31281,11,15,0.73858345,version / gpt / chatgpt
+12514,1,15,0.7382656,version / gpt / chatgpt
+369847,1,15,0.736968,version / gpt / chatgpt
+425440,6,15,0.73686683,version / gpt / chatgpt
+11345,1,16,0.5243318,hi / gpt / help
+290530,1,16,0.522173,hi / gpt / help
+280047,1,16,0.5216618,hi / gpt / help
+163394,11,16,0.52150035,hi / gpt / help
+281925,1,16,0.5196221,hi / gpt / help
+526702,2,16,0.5189308,hi / gpt / help
+96930,1,16,0.518482,hi / gpt / help
+410318,1,16,0.516953,hi / gpt / help
+450285,5,16,0.5168088,hi / gpt / help
+360793,1,16,0.5162314,hi / gpt / help
+167793,5,17,0.86196446,need / code / need help
+390637,2,17,0.8618934,need / code / need help
+276729,5,17,0.859809,need / code / need help
+471833,1,17,0.859807,need / code / need help
+249878,5,17,0.8597731,need / code / need help
+249878,6,17,0.8597731,need / code / need help
+348821,1,17,0.85890687,need / code / need help
+75711,2,17,0.8583702,need / code / need help
+393590,1,17,0.8580581,need / code / need help
+35881,1,17,0.8579124,need / code / need help
+282655,6,18,0.79311895,natsuki / sayori / monika
+364483,1,18,0.7904401,natsuki / sayori / monika
+364484,1,18,0.7904401,natsuki / sayori / monika
+364486,1,18,0.7904401,natsuki / sayori / monika
+364488,1,18,0.7904401,natsuki / sayori / monika
+364490,1,18,0.7904401,natsuki / sayori / monika
+280661,1,18,0.7882633,natsuki / sayori / monika
+261868,1,18,0.78695685,natsuki / sayori / monika
+261869,1,18,0.78695685,natsuki / sayori / monika
+389051,1,18,0.7856163,natsuki / sayori / monika
+101214,1,19,0.7942081,script / write script / write
+112416,1,19,0.79405,script / write script / write
+385257,2,19,0.792623,script / write script / write
+117595,1,19,0.79143363,script / write script / write
+205709,1,19,0.7905818,script / write script / write
+104941,1,19,0.79035103,script / write script / write
+104948,1,19,0.79035103,script / write script / write
+369225,3,19,0.7902134,script / write script / write
+377409,7,19,0.7902124,script / write script / write
+328865,1,19,0.79000163,script / write script / write

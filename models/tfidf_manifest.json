@@ -1,0 +1,9 @@
+{
+  "source_id": "3add0c5a9067",
+  "tfidf_id": "cd1b7d2a2c3e",
+  "seed": 42,
+  "feature_count": 10000,
+  "sample_rows": 50000,
+  "vectorizer": "vectorizer_cd1b7d2a2c3e.joblib",
+  "sample": "sample_cd1b7d2a2c3e.npz"
+}

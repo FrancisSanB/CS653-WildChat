@@ -1,0 +1,10 @@
+{
+  "model_id": "ea0e35b5b270",
+  "eligible": 99056,
+  "one_topic": 73529,
+  "multiple_topics": 25527,
+  "minimum_count": 1982,
+  "minimum_support": 0.02,
+  "max_pattern_length": 4,
+  "elapsed_seconds": 0.6369701060000352
+}

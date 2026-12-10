@@ -1,0 +1,15 @@
+{
+  "Source": "allenai/WildChat",
+  "Source conversation records scanned": 529428,
+  "Conversations retained": 284168,
+  "User prompts retained": 611996,
+  "TF-IDF fitting sample": 50000,
+  "Comparison prompts": 8000,
+  "Main K-Means training prompts": 25000,
+  "Main K-Means assigned prompts": 589781,
+  "Main K-Means unassigned prompts": 22215,
+  "Conversations eligible for GSP": 99056,
+  "Eligible conversations with one distinct topic": 73529,
+  "Eligible conversations with multiple topics": 25527,
+  "One-topic share (%)": 74.23
+}

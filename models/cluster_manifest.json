@@ -1,0 +1,9 @@
+{
+  "tfidf_id": "cd1b7d2a2c3e",
+  "model_id": "ea0e35b5b270",
+  "k": 20,
+  "centers": "centers_ea0e35b5b270.npy",
+  "backend": "cuML GPU",
+  "comparison_rows": 8000,
+  "main_training_rows": 25000
+}

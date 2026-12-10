@@ -1,0 +1,11 @@
+{
+  "model_id": "ea0e35b5b270",
+  "assigned_prompts_scored": 589781,
+  "unassigned_prompts": 22215,
+  "conversations": 284168,
+  "length_quantile": 0.99,
+  "length_cutoff": 13.0,
+  "conversations_above_length_cutoff": 2627,
+  "min_adjacent_transitions": 3,
+  "conversations_eligible_for_transition_ranking": 37413
+}
