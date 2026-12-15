@@ -20,3 +20,14 @@ For a shorter live test, use a different RUN_NAME in all notebooks and set `SOUR
 If Notebook 01 is interrupted, restart it from the beginning. Notebook 04 resumes automatically when its model and RUN_NAME are the same. Rerun downstream stages after changing source, vocabulary or clustering settings. Use a new RUN_NAME to keep separate experiments. If the GPU runs low on memory in Notebook 03, reduce `COMPARISON_ROWS` and `MAIN_TRAIN_ROWS`. If assigning topics runs low on memory in Notebook 04, reduce `PREDICT_BATCH_ROWS`.
 
 When reporting the experiment, distinguish the total source records scanned, retained filtered conversations, the model fitting samples, the comparison sample, and the conversations eligible for GSP. The K-Means coverage in the comparison table is measured over the nonzero TF-IDF comparison rows. The separate full-corpus report includes zero-feature prompts as unassigned.
+
+| Task | Code file in the inspected repository | Status |
+| --- | --- | --- |
+| Sample WildChat and extract user prompts | [01_data_preparation.ipynb](https://github.com/FrancisSanB/CS653-WildChat/blob/main/01_data_preparation.ipynb) | Implemented for English conversations |
+| Cluster prompts | [02_text_embeddings.ipynb](https://github.com/FrancisSanB/CS653-WildChat/blob/main/02_text_embeddings.ipynb), [03_clustering.ipynb](https://github.com/FrancisSanB/CS653-WildChat/blob/main/03_clustering.ipynb) | Implemented |
+| Discover common topics | [04_topic_discovery.ipynb](https://github.com/FrancisSanB/CS653-WildChat/blob/main/04_topic_discovery.ipynb) | Implemented |
+| Describe conversation patterns | [05_conversation_patterns.ipynb](https://github.com/FrancisSanB/CS653-WildChat/blob/main/05_conversation_patterns.ipynb), [06_evaluation.ipynb](https://github.com/FrancisSanB/CS653-WildChat/blob/main/06_evaluation.ipynb) | Implemented |
+| Mine ordered topic sequences | Notebooks 05 and 06 | Implemented with PrefixSpan |
+| Count **direct** topic transitions | Proposed `07_usage_extensions.ipynb` | Missing from the inspected GitHub version |
+| Compare languages and detect language switching | Proposed `07_usage_extensions.ipynb` | Missing; Notebook 01 filters out non-English conversations |
+| Flag unusual conversations | Proposed `07_usage_extensions.ipynb` | Optional extension; missing from the inspected version |

@@ -1,0 +1,9 @@
+joblib
+ipykernel
+numpy
+pandas
+scikit-learn
+matplotlib
+torch 
+torchvision 
+torchaudio

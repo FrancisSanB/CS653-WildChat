@@ -1,9 +1,9 @@
 {
-  "tfidf_id": "cd1b7d2a2c3e",
-  "model_id": "ea0e35b5b270",
+  "tfidf_id": "31bf0e85095d",
+  "model_id": "ef1eb5e7da1a",
   "k": 20,
-  "centers": "centers_ea0e35b5b270.npy",
-  "backend": "cuML GPU",
+  "centers": "centers_ef1eb5e7da1a.npy",
+  "backend": "PyTorch CUDA + CPU graph clustering",
   "comparison_rows": 8000,
   "main_training_rows": 25000
 }
