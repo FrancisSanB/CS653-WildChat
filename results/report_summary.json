@@ -9,7 +9,7 @@
   "Main K-Means assigned prompts": 589781,
   "Main K-Means unassigned prompts": 22215,
   "Conversations eligible for GSP": 99056,
-  "Eligible conversations with one distinct topic": 73529,
-  "Eligible conversations with multiple topics": 25527,
-  "One-topic share (%)": 74.23
+  "Eligible conversations with one distinct topic": 38049,
+  "Eligible conversations with multiple topics": 61007,
+  "One-topic share (%)": 38.41
 }
