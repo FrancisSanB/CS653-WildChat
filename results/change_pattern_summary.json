@@ -1,0 +1,16 @@
+{
+  "model_id": "ef1eb5e7da1a",
+  "dominant_topic": 0,
+  "minimum_support": 0.01,
+  "max_pattern_length": 4,
+  "topic_changes": {
+    "eligible": 61007,
+    "minimum_count": 611,
+    "pattern_count": 111
+  },
+  "without_dominant": {
+    "eligible": 26982,
+    "minimum_count": 270,
+    "pattern_count": 64
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "source_id": "d796e9b3452f",
+  "tfidf_id": "31bf0e85095d",
+  "existing_model_id": "ef1eb5e7da1a",
+  "k_values": [
+    20,
+    30,
+    40
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "train_rows": 25000,
+  "holdout_rows": 5000,
+  "silhouette_rows": 1500,
+  "split_seed": 42,
+  "tfidf_representation_fitted_on_holdout": true,
+  "metric": "cosine silhouette on heldout clustering rows; Euclidean K-Means on L2 TF-IDF",
+  "backend": "PyTorch CUDA"
+}

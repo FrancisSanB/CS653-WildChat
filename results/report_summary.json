@@ -11,5 +11,10 @@
   "Conversations eligible for GSP": 99056,
   "Eligible conversations with one distinct topic": 38049,
   "Eligible conversations with multiple topics": 61007,
-  "One-topic share (%)": 38.41
+  "One-topic share (%)": 38.41,
+  "Prompts with no TF-IDF features (%)": 3.63,
+  "Conversations with topic changes": 61007,
+  "Conversations with 2+ topics after removing largest topic": 26982,
+  "Largest topic ID": 0,
+  "Largest topic share of assigned prompts (%)": 45.93
 }

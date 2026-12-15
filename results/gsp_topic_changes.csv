@@ -1,0 +1,112 @@
+pattern,topic_names,length,distinct_topics,count,support_pct
+8 → 0,use / language / information → list / tell / need,2,2,11987,19.64856491877981
+0 → 8,list / tell / need → use / language / information,2,2,9215,15.104824036585965
+13 → 0,error / data / function → list / tell / need,2,2,7381,12.09861163473044
+1 → 0,story / player / just → list / tell / need,2,2,6157,10.092284491943547
+0 → 13,list / tell / need → error / data / function,2,2,5672,9.297293753175865
+0 → 8 → 0,list / tell / need → use / language / information → list / tell / need,3,2,4849,7.948268231514416
+15 → 0,write / vs / win → list / tell / need,2,2,4394,7.202452177618961
+18 → 0,like / look like / look → list / tell / need,2,2,3880,6.35992591014146
+0 → 15,list / tell / need → write / vs / win,2,2,3783,6.200927762387923
+0 → 19,list / tell / need → make / shorter / list,2,2,3612,5.920632058616224
+0 → 18,list / tell / need → like / look like / look,2,2,3583,5.873096529906404
+19 → 0,make / shorter / list → list / tell / need,2,2,3481,5.70590260134083
+10 → 0,does / mean / does mean → list / tell / need,2,2,3086,5.058435917189831
+0 → 10,list / tell / need → does / mean / does mean,2,2,2996,4.910911862573148
+16 → 0,10 / 11 / 12 → list / tell / need,2,2,2894,4.743717934007573
+8 → 0 → 8,use / language / information → list / tell / need → use / language / information,3,2,2848,4.668316750536824
+8 → 0 → 0,use / language / information → list / tell / need → list / tell / need,3,2,2822,4.625698690314226
+0 → 13 → 0,list / tell / need → error / data / function → list / tell / need,3,2,2749,4.506040290458472
+0 → 1,list / tell / need → story / player / just,2,2,2737,4.486370416509581
+11 → 0,answer / text / following → list / tell / need,2,2,2704,4.43227826315013
+0 → 11,list / tell / need → answer / text / following,2,2,2658,4.356877079679381
+0 → 16,list / tell / need → 10 / 11 / 12,2,2,2486,4.074942219745275
+5 → 0,code / write code / write → list / tell / need,2,2,2479,4.063468126608422
+0 → 5,list / tell / need → code / write code / write,2,2,2300,3.770059173537463
+9 → 0,hi / gpt / know → list / tell / need,2,2,2278,3.7339977379644957
+0 → 0 → 8,list / tell / need → list / tell / need → use / language / information,3,2,2255,3.696297146229121
+13 → 0 → 13,error / data / function → list / tell / need → error / data / function,3,2,2234,3.661874866818562
+0 → 18 → 0,list / tell / need → like / look like / look → list / tell / need,3,2,2079,3.407805661645385
+13 → 5,error / data / function → code / write code / write,2,2,2075,3.4012490369957544
+0 → 4,list / tell / need → work / david / doesn,2,2,1923,3.1520973003098005
+4 → 0,work / david / doesn → list / tell / need,2,2,1922,3.150458144147393
+7 → 0,explain / simple / terms → list / tell / need,2,2,1853,3.037356368941269
+0 → 10 → 0,list / tell / need → does / mean / does mean → list / tell / need,3,2,1843,3.0209648073171933
+0 → 19 → 0,list / tell / need → make / shorter / list → list / tell / need,3,2,1810,2.9668726539577426
+8 → 8 → 0,use / language / information → use / language / information → list / tell / need,3,2,1763,2.8898323143245856
+13 → 0 → 0,error / data / function → list / tell / need → list / tell / need,3,2,1733,2.840657629452358
+0 → 7,list / tell / need → explain / simple / terms,2,2,1731,2.8373793171275428
+0 → 15 → 0,list / tell / need → write / vs / win → list / tell / need,3,2,1671,2.739029947383087
+8 → 0 → 8 → 0,use / language / information → list / tell / need → use / language / information → list / tell / need,4,2,1552,2.543970364056584
+0 → 8 → 8,list / tell / need → use / language / information → use / language / information,3,2,1514,2.4816824298850952
+5 → 13,code / write code / write → error / data / function,2,2,1487,2.4374252135000902
+0 → 0 → 13,list / tell / need → list / tell / need → error / data / function,3,2,1482,2.4292294326880524
+0 → 8 → 0 → 0,list / tell / need → use / language / information → list / tell / need → list / tell / need,4,2,1430,2.3439933122428576
+8 → 13,use / language / information → error / data / function,2,2,1408,2.3079318766698904
+0 → 11 → 0,list / tell / need → answer / text / following → list / tell / need,3,2,1405,2.303014408182668
+0 → 0 → 8 → 0,list / tell / need → list / tell / need → use / language / information → list / tell / need,4,2,1376,2.2554788794728475
+0 → 8 → 0 → 8,list / tell / need → use / language / information → list / tell / need → use / language / information,4,2,1321,2.1653252905404297
+0 → 16 → 0,list / tell / need → 10 / 11 / 12 → list / tell / need,3,2,1314,2.1538511974035766
+13 → 13 → 0,error / data / function → error / data / function → list / tell / need,3,2,1280,2.0981198878817184
+8 → 15,use / language / information → write / vs / win,2,2,1271,2.08336748242005
+0 → 1 → 0,list / tell / need → story / player / just → list / tell / need,3,2,1257,2.060419296146344
+13 → 8,error / data / function → use / language / information,2,2,1254,2.0555018276591213
+14 → 0,script / write script / write → list / tell / need,2,2,1195,1.9587916140770731
+8 → 19,use / language / information → make / shorter / list,2,2,1175,1.9260084908289212
+0 → 4 → 0,list / tell / need → work / david / doesn → list / tell / need,3,2,1071,1.7555362499385316
+0 → 13 → 13,list / tell / need → error / data / function → error / data / function,3,2,1067,1.7489796252889012
+0 → 5 → 0,list / tell / need → code / write code / write → list / tell / need,3,2,1056,1.7309489075024178
+2 → 0,hello / natsuki / sayori → list / tell / need,2,2,1048,1.717835658203157
+8 → 18,use / language / information → like / look like / look,2,2,1039,1.7030832527414888
+15 → 8,write / vs / win → use / language / information,2,2,1012,1.6588260363564837
+13 → 0 → 13 → 0,error / data / function → list / tell / need → error / data / function → list / tell / need,4,2,1012,1.6588260363564837
+8 → 11,use / language / information → answer / text / following,2,2,981,1.6080121953218482
+18 → 0 → 0,like / look like / look → list / tell / need → list / tell / need,3,2,943,1.5457242611503599
+0 → 0 → 18,list / tell / need → list / tell / need → like / look like / look,3,2,929,1.5227760748766535
+1 → 14,story / player / just → script / write script / write,2,2,912,1.4949104201157244
+0 → 7 → 0,list / tell / need → explain / simple / terms → list / tell / need,3,2,910,1.4916321077909092
+8 → 0 → 0 → 0,use / language / information → list / tell / need → list / tell / need → list / tell / need,4,2,893,1.46376645302998
+1 → 19,story / player / just → make / shorter / list,2,2,886,1.452292359893127
+0 → 8 → 8 → 0,list / tell / need → use / language / information → use / language / information → list / tell / need,4,2,883,1.4473748914059041
+0 → 13 → 0 → 13,list / tell / need → error / data / function → list / tell / need → error / data / function,4,2,852,1.3965610503712689
+11 → 8,answer / text / following → use / language / information,2,2,848,1.3900044257216384
+15 → 0 → 15,write / vs / win → list / tell / need → write / vs / win,3,2,848,1.3900044257216384
+1 → 15,story / player / just → write / vs / win,2,2,840,1.3768911764223777
+15 → 0 → 0,write / vs / win → list / tell / need → list / tell / need,3,2,828,1.3572213024734867
+0 → 0 → 13 → 0,list / tell / need → list / tell / need → error / data / function → list / tell / need,4,2,827,1.355582146311079
+8 → 0 → 0 → 8,use / language / information → list / tell / need → list / tell / need → use / language / information,4,2,826,1.3539429901486715
+0 → 14,list / tell / need → script / write script / write,2,2,818,1.3408297408494108
+0 → 0 → 10,list / tell / need → list / tell / need → does / mean / does mean,3,2,809,1.3260773353877424
+1 → 0 → 0,story / player / just → list / tell / need → list / tell / need,3,2,805,1.319520710738112
+1 → 0 → 1,story / player / just → list / tell / need → story / player / just,3,2,802,1.3146032422508893
+0 → 13 → 0 → 0,list / tell / need → error / data / function → list / tell / need → list / tell / need,4,2,800,1.311324929926074
+19 → 0 → 0,make / shorter / list → list / tell / need → list / tell / need,3,2,790,1.2949333683019981
+10 → 0 → 0,does / mean / does mean → list / tell / need → list / tell / need,3,2,781,1.2801809628403298
+13 → 5 → 0,error / data / function → code / write code / write → list / tell / need,3,3,781,1.2801809628403298
+0 → 0 → 19,list / tell / need → list / tell / need → make / shorter / list,3,2,774,1.2687068697034767
+18 → 8,like / look like / look → use / language / information,2,2,773,1.267067713541069
+11 → 0 → 0,answer / text / following → list / tell / need → list / tell / need,3,2,768,1.2588719327290312
+0 → 0 → 15,list / tell / need → list / tell / need → write / vs / win,3,2,757,1.2408412149425476
+0 → 0 → 0 → 8,list / tell / need → list / tell / need → list / tell / need → use / language / information,4,2,751,1.231006277968102
+19 → 8,make / shorter / list → use / language / information,2,2,743,1.2178930286688412
+8 → 0 → 13,use / language / information → list / tell / need → error / data / function,3,3,723,1.1851099054206895
+8 → 16,use / language / information → 10 / 11 / 12,2,2,709,1.162161719146983
+9 → 8,hi / gpt / know → use / language / information,2,2,707,1.1588834068221678
+8 → 4,use / language / information → work / david / doesn,2,2,705,1.1556050944973528
+8 → 1,use / language / information → story / player / just,2,2,696,1.1408526890356845
+13 → 5 → 13,error / data / function → code / write code / write → error / data / function,3,2,696,1.1408526890356845
+0 → 0 → 11,list / tell / need → list / tell / need → answer / text / following,3,2,693,1.1359352205484616
+8 → 0 → 8 → 8,use / language / information → list / tell / need → use / language / information → use / language / information,4,2,692,1.134296064386054
+1 → 18,story / player / just → like / look like / look,2,2,683,1.1195436589243857
+13 → 0 → 5,error / data / function → list / tell / need → code / write code / write,3,3,682,1.117904502761978
+8 → 13 → 0,use / language / information → error / data / function → list / tell / need,3,3,679,1.1129870342747554
+8 → 8 → 0 → 8,use / language / information → use / language / information → list / tell / need → use / language / information,4,2,676,1.1080695657875326
+0 → 0 → 16,list / tell / need → list / tell / need → 10 / 11 / 12,3,2,665,1.090038848001049
+16 → 0 → 0,10 / 11 / 12 → list / tell / need → list / tell / need,3,2,634,1.0392250069664137
+13 → 8 → 0,error / data / function → use / language / information → list / tell / need,3,3,633,1.0375858508040061
+13 → 10,error / data / function → does / mean / does mean,2,2,626,1.026111757667153
+8 → 10,use / language / information → does / mean / does mean,2,2,623,1.0211942891799302
+8 → 5,use / language / information → code / write code / write,2,2,621,1.017915976855115
+15 → 19,write / vs / win → make / shorter / list,2,2,615,1.0080810398806694
+4 → 8,work / david / doesn → use / language / information,2,2,611,1.001524415231039
+5 → 0 → 0,code / write code / write → list / tell / need → list / tell / need,3,2,611,1.001524415231039

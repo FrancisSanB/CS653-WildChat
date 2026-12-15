@@ -1,0 +1,4 @@
+method,k,clusters,coverage,own_subset_silhouette,fit_seconds,eps,min_samples,selected,source,own_subset_score_rows,assigned_comparison_rows,comparison_rows,silhouette_sampling_pool_rows
+DBSCAN,,47,0.120375,0.7478386759757996,0.027547999983653426,0.35,5.0,False,Notebook 03,,963,8000,1500
+DBSCAN,,94,0.244875,0.3440433740615845,0.024265200016088784,0.5,5.0,True,Notebook 03,,1959,8000,1500
+DBSCAN,,62,0.543625,0.11046221852302551,0.0240271000075154,0.65,5.0,False,Notebook 03,,4349,8000,1500
