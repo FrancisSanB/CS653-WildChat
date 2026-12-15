@@ -1,0 +1,16 @@
+{
+  "source_id": "d796e9b3452f",
+  "model_id": "ef1eb5e7da1a",
+  "conversations": 284168,
+  "direct_assigned_topic_pairs": 298454,
+  "direct_topic_change_pairs": 122866,
+  "length_cutoff_strictly_above": 13.0,
+  "long_conversations": 2627,
+  "surprisal_eligible_conversations": 37413,
+  "surprisal_cutoff_strictly_above": 4.179276134053053,
+  "rare_transition_conversations": 1871,
+  "sampled_conversations_with_language_switch": 500,
+  "flagged_conversations": 4959,
+  "language_sample_conversations": 22728,
+  "elapsed_seconds": 29.13459030003287
+}
